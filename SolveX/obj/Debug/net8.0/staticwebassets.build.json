@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "Hash": "ULD4Xzh1VRmyvBWzv3lFhnOGYZQhx5i7mNojFEY3WXA=",
+  "Source": "SolveX",
+  "BasePath": "_content/SolveX",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "SolveX/wwwroot",
+      "Source": "SolveX",
+      "ContentRoot": "/home/dave/SolveX/wwwroot/",
+      "BasePath": "_content/SolveX",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/home/dave/SolveX/wwwroot/css/styles.css",
+      "SourceId": "SolveX",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/dave/SolveX/wwwroot/",
+      "BasePath": "_content/SolveX",
+      "RelativePath": "css/styles.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/css/styles.css"
+    },
+    {
+      "Identity": "/home/dave/SolveX/wwwroot/index.html",
+      "SourceId": "SolveX",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/dave/SolveX/wwwroot/",
+      "BasePath": "_content/SolveX",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/index.html"
+    },
+    {
+      "Identity": "/home/dave/SolveX/wwwroot/js/app.js",
+      "SourceId": "SolveX",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/dave/SolveX/wwwroot/",
+      "BasePath": "_content/SolveX",
+      "RelativePath": "js/app.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/js/app.js"
+    }
+  ]
+}

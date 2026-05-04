@@ -1,0 +1,33 @@
+{
+  "Files": [
+    {
+      "Id": "/home/dave/SolveX/wwwroot/css/styles.css",
+      "PackagePath": "staticwebassets/css/styles.css"
+    },
+    {
+      "Id": "/home/dave/SolveX/wwwroot/index.html",
+      "PackagePath": "staticwebassets/index.html"
+    },
+    {
+      "Id": "/home/dave/SolveX/wwwroot/js/app.js",
+      "PackagePath": "staticwebassets/js/app.js"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.SolveX.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.SolveX.props",
+      "PackagePath": "build\\SolveX.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.SolveX.props",
+      "PackagePath": "buildMultiTargeting\\SolveX.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.SolveX.props",
+      "PackagePath": "buildTransitive\\SolveX.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

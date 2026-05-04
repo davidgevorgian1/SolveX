@@ -1,0 +1,6 @@
+@SolveX_HostAddress = http://localhost:5049
+
+GET {{SolveX_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

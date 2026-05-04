@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SolveX — Interactive Learning Platform</title>
+  <link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+
+  <!-- ══ HEADER ══ -->
+  <header>
+    <div class="header-top">
+      <div class="logo">Solve<span>X</span></div>
+      <div class="logo-sub">Interactive Learning Platform for Numerical Methods &amp; Linear Algebra</div>
+    </div>
+
+    <nav class="header-nav">
+      <div class="nav-group la-group">
+        <div class="nav-group-label">
+          <span class="nav-group-icon">📐</span> Linear Algebra
+        </div>
+        <div class="nav-items">
+          <a class="nav-item active" data-method="gaussian">Gaussian Elimination</a>
+          <a class="nav-item" data-method="inverse">Matrix Inverse</a>
+          <a class="nav-item" data-method="eigenvalues">Eigenvalues</a>
+        </div>
+      </div>
+
+      <div class="nav-separator"></div>
+
+      <div class="nav-group nm-group">
+        <div class="nav-group-label">
+          <span class="nav-group-icon">📊</span> Numerical Methods
+        </div>
+        <div class="nav-items">
+          <a class="nav-item" data-method="recurrence">Recurrence Relations</a>
+          <a class="nav-item" data-method="diffeq">Differential Equations</a>
+          <a class="nav-item" data-method="chords">Method of Chords</a>
+          <a class="nav-item" data-method="newton">Newton's Method</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ══ MAIN ══ -->
+  <main>
+
+    <!-- Method title -->
+    <div class="method-hero">
+      <span class="method-badge" id="method-badge">Linear Algebra</span>
+      <h1 id="method-title">Gaussian Elimination</h1>
+      <p id="method-desc" class="method-desc">
+        Solve systems of linear equations step-by-step using row reduction.
+      </p>
+    </div>
+
+    <!-- Mode tabs -->
+    <div class="mode-tabs">
+      <button class="mode-tab" data-mode="lecture">
+        <div class="mode-icon">📖</div>
+        <div class="mode-name">Lecture Mode</div>
+        <div class="mode-hint">Slides &amp; explanations</div>
+      </button>
+      <button class="mode-tab active" data-mode="practice">
+        <div class="mode-icon">⚡</div>
+        <div class="mode-name">Practice Mode</div>
+        <div class="mode-hint">Interactive tools</div>
+      </button>
+      <button class="mode-tab" data-mode="mixed">
+        <div class="mode-icon">🔀</div>
+        <div class="mode-name">Mixed Mode</div>
+        <div class="mode-hint">Theory + practice</div>
+      </button>
+    </div>
+
+    <!-- Dynamic content -->
+    <div id="content-area"></div>
+
+  </main>
+
+  <!-- ══ FOOTER ══ -->
+  <footer>
+    <p>SolveX &mdash; Interactive Learning Platform &nbsp;|&nbsp; Numerical Methods &amp; Linear Algebra</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
